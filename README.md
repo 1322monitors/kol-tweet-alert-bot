@@ -2,11 +2,11 @@
 
 [![License: MIT](https://img.shields.io/github/license/1322monitors/kol-tweet-alert-bot?style=flat-square&color=blue)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/1322monitors/kol-tweet-alert-bot?style=flat-square)](https://github.com/1322monitors/kol-tweet-alert-bot/commits) [![CI](https://github.com/1322monitors/kol-tweet-alert-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/1322monitors/kol-tweet-alert-bot/actions/workflows/ci.yml) [![Built for 1322.io](https://img.shields.io/badge/built%20for-1322.io-3b82f6?style=flat-square)](https://1322.io) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/1322monitors/kol-tweet-alert-bot/pulls)
 
-A real-time crypto KOL tweet alert bot in about 120 lines of Python: it watches the X (Twitter) accounts on your 1322 list over the X WebSocket, finds Solana and EVM contract addresses in each new tweet and sends a Telegram alert. It is a crypto Twitter monitoring tool for memecoin entries and KOL-driven trades. X typically arrives 150-250ms after posting. It can also watch the Binance Square creators on your list: Binance Square has its own WebSocket feed and key, so the bot opens a second socket for it. Maintained by the 1322 team; the consumer pattern is generic.
+A real-time crypto KOL tweet alert bot in about 120 lines of Python: it watches the X (Twitter) accounts on your 1322 list over the X WebSocket, finds Solana and EVM contract addresses in each new tweet and sends a Telegram alert. It is a crypto Twitter monitoring tool for memecoin entries and KOL-driven trades. X posts arrive 150-250ms from publication on X, measured daily (selected X Ultimate accounts ~100ms average, measured). It can also watch the Binance Square creators on your list: Binance Square has its own WebSocket feed and key, so the bot opens a second socket for it, and Square posts arrive sub-second from the moment they go public. Maintained by the 1322 team; the consumer pattern is generic.
 
 The bot holds a persistent WebSocket per source and reacts the moment a tracked
 KOL posts, which is the whole point for memecoin entries and KOL-driven trades.
-You do not need an X developer account.
+You do not need an X developer account, and 1322 does not bill per tweet: X's own Activity API bills per event delivered, so its cost follows how often the tracked accounts post (prices: https://1322.io/blog/twitter-api-pricing), while X Starter is a flat $250/month for 100 accounts with the WebSocket included.
 
 - Crypto KOL tracking: https://1322.io/use-cases/crypto-kol-tracking
 - Full walkthrough: https://1322.io/blog/kol-tweet-alert-bot-python
