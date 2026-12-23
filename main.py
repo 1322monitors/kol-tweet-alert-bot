@@ -19,7 +19,8 @@ from websockets.asyncio.client import connect
 # X: your 1322 X API key, sent as the X-API-Key header.
 API_KEY = os.environ.get("API_KEY")
 WS_URL = os.environ.get("WS_URL") or "wss://ws.normal.1322.io/ws/normal"
-# Optional Binance Square feed: ws_path and WS key from the API access page.
+# Optional Binance Square feed: ws_path and ws_key from
+# GET https://binance.1322.io/v1/ws/status (ws_key is not the API key).
 BINANCE_WS_PATH = os.environ.get("BINANCE_WS_PATH", "").strip("/")
 BINANCE_WS_KEY = os.environ.get("BINANCE_WS_KEY")
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")

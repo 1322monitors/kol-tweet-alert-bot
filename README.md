@@ -18,7 +18,7 @@ You do not need an X developer account, and 1322 does not bill per tweet: X's ow
 
 - Python 3.10+ and `pip install -r requirements.txt` (websockets 13+, aiohttp)
 - A 1322 X API key from the API access page in your dashboard. X Starter is $250/month for 100 accounts, WebSocket included.
-- Optional, for Binance Square: your Binance Square `ws_path` and WS key, from the same API access page (or `GET https://binance.1322.io/v1/dashboard`). Binance Square Lite is $300/month for 5 accounts; its WebSocket is a +$100/month add-on.
+- Optional, for Binance Square: your Binance Square `ws_path` and WS key, from `GET https://binance.1322.io/v1/ws/status` with your Binance Square API key as `X-Api-Key`. Copy URL on the Workspace page of your dashboard gives the complete WebSocket URL with both in it. Binance Square Lite is $300/month for 5 accounts; its WebSocket is a +$100/month add-on.
 - A Telegram bot token from @BotFather and your chat id. Without them the bot prints alerts to the console.
 
 A one-day evaluation is available on request, reviewed by the team, no card: https://1322.io/trial. All plans: https://1322.io/pricing
